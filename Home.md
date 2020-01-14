@@ -7,7 +7,7 @@
 * [x] no bandwidth, speed, count restriction
 * [x] [multi image upload ](https://github.com/jackkoolage/MediaFire-Images/wiki/folder-drag-n-drop)
 * [x] [drag n drop upload](https://i.postimg.cc/RhHrgH8L/Media-Fire-Images-Yo-Hv6mb-PPO.png)
-* [x] thumbnails supported
+* [x] [thumbnails supported](https://github.com/jackkoolage/MediaFire-Images/wiki/thumbnails)
 * [x] image search supported
 * [x] copy, move, delete, rename, change privacy
 * [x] download multiable images
