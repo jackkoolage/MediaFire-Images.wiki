@@ -13,7 +13,7 @@
 * [x] download multiable images
 * [x] download/upload folder
 * [x] [upload zip images file](https://i.postimg.cc/SQcf9pyz/Media-Fire-Images-ik9lj8b2-Ca.png)
-* [x] get images url in 6 different formats:
+* [x] [get images url in 6 different formats:](https://i.postimg.cc/C5jjjbkq/ure-Wiz849.png)
 1. Direct link
 1. Reddit Markdown
 1. Github Markdown
