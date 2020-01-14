@@ -5,7 +5,7 @@
 * [x] uploading progress tracking
 * [x] reupload images to 20+ image sharing services
 * [x] no bandwidth, speed, count restriction
-* [x]  [https://github.com/jackkoolage/MediaFire-Images/wiki/folder-drag-n-drop](multi image upload)
+* [x] multi image upload [https://github.com/jackkoolage/MediaFire-Images/wiki/folder-drag-n-drop](info)
 * [x] drag n drop upload
 * [x] thumbnails supported
 * [x] image search supported
