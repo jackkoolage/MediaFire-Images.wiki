@@ -1,6 +1,6 @@
 **turn mediafire into image storage service like imageshack, tinypic, flickr ect...**
 
-* [x] folders managment
+* [x] [folders managment](https://i.postimg.cc/1zZJ255P/ure-Wiz848.png)
 * [x] [proxy supports](https://i.postimg.cc/DzVMhP69/Media-Fire-Images-jr7-Lp-MRLp-I.png)
 * [x] [uploading progress tracking](https://i.postimg.cc/7ZQqndxg/Media-Fire-Images-advhh-KIFO3.png)
 * [x] [reupload images to 20+ image sharing services](https://i.postimg.cc/pLKmGP6D/ure-Wiz847.png)
