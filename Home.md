@@ -1,12 +1,5 @@
-turn mediafire into image storage service like imageshack, tinypic, flickr ect...
-* [x] get images url in 6 different formats:
-1. Direct link
-1. Reddit Markdown
-1. Github Markdown
-1. Thumbnail for forums
-1. Thumbnail for website
-1. Hotlink for forums
-1. Hotlink for website
+**turn mediafire into image storage service like imageshack, tinypic, flickr ect...**
+
 * [x] folders managment
 * [x] proxy supports
 * [x] uploading progress tracking
@@ -20,6 +13,14 @@ turn mediafire into image storage service like imageshack, tinypic, flickr ect..
 * [x] download multiable images
 * [x] download/upload folder
 * [x] upload zip images file
+* [x] get images url in 6 different formats:
+1. Direct link
+1. Reddit Markdown
+1. Github Markdown
+1. Thumbnail for forums
+1. Thumbnail for website
+1. Hotlink for forums
+1. Hotlink for website
 * output example:  `http://www.mediafire.com/convkey/89a0f77e/1wdr2qtlscmtw4szg.jpg`
 
 ![main](https://i.postimg.cc/qqVXJHqr/Media-Fire-Images-6-RSk-KTjiyb.png)
