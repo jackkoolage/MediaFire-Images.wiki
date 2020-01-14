@@ -1,5 +1,12 @@
 turn mediafire into image storage service like imageshack, tinypic, flickr ect...
-* [x] get images url in 6 formatting (Direct link, Reddit Markdown, Github Markdown, Thumbnail for forums, Thumbnail for website, Hotlink for forums, Hotlink for website)
+* [x] get images url in 6 different formats:
+1. Direct link
+1. Reddit Markdown
+1. Github Markdown
+1. Thumbnail for forums
+1. Thumbnail for website
+1. Hotlink for forums
+1. Hotlink for website
 * [x] folders managment
 * [x] proxy supports
 * [x] uploading progress tracking
