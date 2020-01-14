@@ -12,7 +12,7 @@
 * [x] [copy, move, delete, rename, change privacy](https://i.postimg.cc/cH1JC0CN/ure-Wiz846.png)
 * [x] download multiable images
 * [x] download/upload folder
-* [x] upload zip images file
+* [x] [upload zip images file](https://i.postimg.cc/SQcf9pyz/Media-Fire-Images-ik9lj8b2-Ca.png)
 * [x] get images url in 6 different formats:
 1. Direct link
 1. Reddit Markdown
