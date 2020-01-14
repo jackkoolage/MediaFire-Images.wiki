@@ -8,8 +8,8 @@
 * [x] [multi image upload ](https://github.com/jackkoolage/MediaFire-Images/wiki/folder-drag-n-drop)
 * [x] [drag n drop upload](https://i.postimg.cc/RhHrgH8L/Media-Fire-Images-Yo-Hv6mb-PPO.png)
 * [x] [thumbnails supported](https://github.com/jackkoolage/MediaFire-Images/wiki/thumbnails)
-* [x] image search supported
-* [x] copy, move, delete, rename, change privacy
+* [x] [image search supported](https://i.postimg.cc/FRvLxMKP/ure-Wiz845.png)
+* [x] [copy, move, delete, rename, change privacy](https://i.postimg.cc/cH1JC0CN/ure-Wiz846.png)
 * [x] download multiable images
 * [x] download/upload folder
 * [x] upload zip images file
