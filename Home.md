@@ -14,3 +14,9 @@ turn mediafire into image storage service like imageshack, tinypic, flickr ect..
 * [x] download/upload folder
 * [x] upload zip images file
 * output example:  `http://www.mediafire.com/convkey/89a0f77e/1wdr2qtlscmtw4szg.jpg`
+
+![main](https://i.postimg.cc/qqVXJHqr/Media-Fire-Images-6-RSk-KTjiyb.png)
+
+![output](https://i.postimg.cc/QN1BkBNN/Media-Fire-Images-c0m-Fg-Yy-OMo.png)
+
+![with thumbnails](https://i.postimg.cc/SKnRXRth/Media-Fire-Images-PK8eq-QOQh-P.png)
