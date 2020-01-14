@@ -2,7 +2,7 @@
 
 * [x] folders managment
 * [x] proxy supports
-* [x] uploading progress tracking
+* [x] [uploading progress tracking](https://i.postimg.cc/7ZQqndxg/Media-Fire-Images-advhh-KIFO3.png)
 * [x] [reupload images to 20+ image sharing services](https://i.postimg.cc/pLKmGP6D/ure-Wiz847.png)
 * [x] no bandwidth, speed, count restriction
 * [x] [multi image upload ](https://github.com/jackkoolage/MediaFire-Images/wiki/folder-drag-n-drop)
