@@ -23,8 +23,8 @@
 1. Hotlink for website
 * output example:  `http://www.mediafire.com/convkey/89a0f77e/1wdr2qtlscmtw4szg.jpg`
 
-* `Download:`  [https://github.com/jackkoolage/MediaFire-Images/releases](https://github.com/jackkoolage/MediaFire-Images/releases)
-* `Help:`  [https://github.com/jackkoolage/MediaFire-Images/wiki](https://github.com/jackkoolage/MediaFire-Images/wiki)
+`Download:`  [https://github.com/jackkoolage/MediaFire-Images/releases](https://github.com/jackkoolage/MediaFire-Images/releases) <br>
+`Help:`  [https://github.com/jackkoolage/MediaFire-Images/wiki](https://github.com/jackkoolage/MediaFire-Images/wiki) <br>
 
 
 ![main](https://i.postimg.cc/qqVXJHqr/Media-Fire-Images-6-RSk-KTjiyb.png)
